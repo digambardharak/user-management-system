@@ -223,9 +223,10 @@ This project demonstrates practical implementation of:
 ## Author
 
 **Digambar Dharak**
+Junior Data Analyst | Junior Data Science | Python | Software Development | PowerBi | SQL | Excel |
 
-Data Science | Python | Software Development
+##Linkedin Profile:-  www.linkedin.com/in/digambardharak
 
 ## Project Type
 
-Internship Week 4 Task — User Management System
+Simple python project for practice:-  User Management System
